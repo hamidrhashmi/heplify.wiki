@@ -3,6 +3,8 @@ HEP Collector is a service that takes HEP packets as input and forwards them to 
 
 ### How to Use HEP Collector?
 
+![image](https://user-images.githubusercontent.com/14875110/175228207-ed8e3845-d468-4191-aad1-b0715bc64791.png)
+
 
 ### How to run heplify as HEP Collector?
 
